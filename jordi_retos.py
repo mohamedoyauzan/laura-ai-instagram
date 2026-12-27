@@ -54,7 +54,7 @@ def deliver(slot, prepare):
         with urllib.request.urlopen(url,timeout=80) as r:
             require(hashlib.sha256(r.read()).digest()==hashlib.sha256(video.read_bytes()).digest(), 'Archivo distinto en origen')
         item = ig(uid+'/media',True,media_type='REELS',video_url=url,share_to_feed='true',
-                  is_ai_generated='true',thumb_offset='0',caption=caption)
+                  is_ai_generated='true',thumb_offset='967' if slot=='dominadas' else '0',caption=caption)
         cid=str(item['id'])
         wait_until_ready(cid,token,360)
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('prepared='+cid,file=f)
