@@ -375,6 +375,42 @@
       },
       "status": "expired",
       "expired_at": "2026-11-11T02:43:39.450557+01:00"
+    },
+    {
+      "id": "auto-2027-01-02-post-1000",
+      "publish_at": "2027-01-02T10:00:00+01:00",
+      "kind": "post",
+      "file": "posts/jordi/automation/2027-01-02/post.jpg",
+      "caption": "¿Tu última repetición se parece a la primera? Grábate de frente y compara la subida y la bajada en las elevaciones laterales.\n\n1. Abre los brazos hacia los lados hasta la altura de los hombros. Mantén una ligera flexión en los codos durante el recorrido.\n2. Baja las mancuernas despacio. Si necesitas balancearte para volver a subir, prueba con menos peso.\n\nEn rojo ves el deltoides y en ámbar la parte superior del trapecio. Ambos participan en el movimiento. Los colores indican dónde está cada músculo.\n\nGuarda la guía para tu próxima sesión de hombros.\n\n#ElevacionesLaterales #Hombros #TécnicaGym #Anatomía3D\n\nModelo human-muscle-rig © 2026 Robin Neubauer (https://github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Rostro adaptado de MakeHuman, CC0 (https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj). Jordi Fitt adaptó la superficie, la postura, las mancuernas, los colores y la iluminación.",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "f4e1bf3b25d70e3d2e15bcf67fb6306743fc83a47ce9f8c2d677675f63becdfc"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "auto-2027-01-02-story-1300",
+      "publish_at": "2027-01-02T13:00:00+01:00",
+      "kind": "story",
+      "file": "posts/jordi/automation/2027-01-02/story-13h.jpg",
+      "caption": "",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "85974410b57d86c945fb21c5040cf2c7d2e71ce31178717b59d1d618b247753c"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "auto-2027-01-02-story-1500",
+      "publish_at": "2027-01-02T15:00:00+01:00",
+      "kind": "story",
+      "file": "posts/jordi/automation/2027-01-02/story-15h.jpg",
+      "caption": "",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "20b95d37148d10650c846d5b02b6773b1432ccebe7478b1d91a9f7c4f891bb75"
+      },
+      "status": "pending"
     }
   ]
 }

@@ -144,6 +144,37 @@ def verify_expected_account() -> dict:
     }
 
 
+def catch_up(*, now=None, dry_run=False, slot_id=""):
+    """Cada franja de hoy se procesa una vez, en orden, incluso si Actions se retrasa."""
+    if slot_id or dry_run:
+        return run(now=now, dry_run=dry_run, slot_id=slot_id)
+    moment = now or datetime.now(TZ)
+    schedule = load_schedule()
+    if schedule.get('account_username') != 'jordi_fitt':
+        raise RuntimeError('La cola no pertenece a Jordi.')
+    expire_old(schedule, moment)
+    due = [i for i in schedule["items"] if i["status"] == "pending"
+           and datetime.fromisoformat(i["publish_at"]) <= moment]
+    if not due:
+        return run(now=moment)
+    slots = set()
+    for item in due:
+        key = (item["kind"], item["publish_at"])
+        if key in slots or len(due) > 4:
+            raise RuntimeError('Hay horarios repetidos o un lote demasiado grande.')
+        slots.add(key)
+    results = []
+    for _ in due:
+        if now is None and datetime.now(TZ).date() != moment.date():
+            break
+        # run vuelve a abrir la cola y guarda el ID antes de procesar otra pieza.
+        result = run(now=moment)
+        if not result.get("published"):
+            break
+        results.append(result)
+    return {"published": bool(results), "results": results}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -161,7 +192,7 @@ def main() -> int:
             output = verify_expected_account()
         else:
             test_now = datetime.fromisoformat(args.now) if args.now else None
-            output = run(now=test_now, dry_run=args.dry_run, slot_id=args.slot)
+            output = catch_up(now=test_now, dry_run=args.dry_run, slot_id=args.slot)
         print(json.dumps(output, ensure_ascii=False))
         return 0
     except (InstagramAPIError, OSError, RuntimeError, ValueError) as exc:
