@@ -377,20 +377,8 @@
       "expired_at": "2026-11-11T02:43:39.450557+01:00"
     },
     {
-      "id": "auto-2027-01-02-post-1000",
-      "publish_at": "2027-01-02T10:00:00+01:00",
-      "kind": "post",
-      "file": "posts/jordi/automation/2027-01-02/post.jpg",
-      "caption": "¿Tu última repetición se parece a la primera? Grábate de frente y compara la subida y la bajada en las elevaciones laterales.\n\n1. Abre los brazos hacia los lados hasta la altura de los hombros. Mantén una ligera flexión en los codos durante el recorrido.\n2. Baja las mancuernas despacio. Si necesitas balancearte para volver a subir, prueba con menos peso.\n\nEn rojo ves el deltoides y en ámbar la parte superior del trapecio. Ambos participan en el movimiento. Los colores indican dónde está cada músculo.\n\nGuarda la guía para tu próxima sesión de hombros.\n\n#ElevacionesLaterales #Hombros #TécnicaGym #Anatomía3D\n\nModelo human-muscle-rig © 2026 Robin Neubauer (https://github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Rostro adaptado de MakeHuman, CC0 (https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj). Jordi Fitt adaptó la superficie, la postura, las mancuernas, los colores y la iluminación.",
-      "quality": {
-        "status": "approved",
-        "source_sha256": "f4e1bf3b25d70e3d2e15bcf67fb6306743fc83a47ce9f8c2d677675f63becdfc"
-      },
-      "status": "pending"
-    },
-    {
-      "id": "auto-2027-01-02-reel-1200",
-      "publish_at": "2027-01-02T12:00:00+01:00",
+      "id": "auto-2027-01-02-reel-0800",
+      "publish_at": "2027-01-02T08:00:00+01:00",
       "kind": "reel",
       "file": "posts/jordi/automation/2027-01-02/Jordi-Agarre.mp4",
       "caption": "¿Agarre medio o ancho en el jalón? Antes de mirar los kilos, elige el tuyo. 👇\n\nLa sorpresa está en la segunda pregunta. ¿Mover más peso significa que el dorsal trabajó más?\n\nEn un estudio con 15 hombres, estas fueron las cargas medias máximas para completar seis repeticiones con las palmas hacia delante.\n\n🟢 Medio · 1,5 veces el ancho de hombros · 80 kg\n🟠 Ancho · 2 veces el ancho de hombros · 77,3 kg\n\nEl grupo movió 2,7 kg más con el medio. La actividad eléctrica del dorsal durante la repetición completa fue similar. El estudio no midió qué agarre hace crecer más la espalda.\n\nEn tu próxima sesión, prueba el medio con un peso que controles. Mantén el torso estable y compara cómo se siente el recorrido. Los kilos del estudio son promedios del grupo, no una meta para ti.\n\n¿Tu compañero de gym siempre agarra la barra por los extremos? Pásale la prueba sin contarle el resultado.\n\nSígueme para ver qué cambia en el remo cuando separas los codos del cuerpo.\n\nFuente · Andersen y cols. (2014) · PMID 24662157\n#JalónAlPecho #EntrenamientoDeEspalda #DorsalAncho #Anatomía3D\n\nModelo adaptado de human-muscle-rig © 2026 Robin Neubauer (github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (dbarchive.biosciencedbc.jp/en/bodyparts3d/). CC BY 4.0, creativecommons.org/licenses/by/4.0/. Rostro de MakeHuman, CC0 (github.com/makehumancommunity/makehuman). Jordi Fitt adaptó superficie, postura y colores, y creó la máquina, la animación y el montaje.",
@@ -401,6 +389,18 @@
         "cover_archive": "posts/jordi/automation/2027-01-02/Portada.jpg",
         "cover_sha256": "fb2b6606defa6453a31c37d30ff8fb68d723485b7c524e677d1d04fc48ba941d"
       }
+    },
+    {
+      "id": "auto-2027-01-02-post-1000",
+      "publish_at": "2027-01-02T10:00:00+01:00",
+      "kind": "post",
+      "file": "posts/jordi/automation/2027-01-02/post.jpg",
+      "caption": "¿Tu última repetición se parece a la primera? Grábate de frente y compara la subida y la bajada en las elevaciones laterales.\n\n1. Abre los brazos hacia los lados hasta la altura de los hombros. Mantén una ligera flexión en los codos durante el recorrido.\n2. Baja las mancuernas despacio. Si necesitas balancearte para volver a subir, prueba con menos peso.\n\nEn rojo ves el deltoides y en ámbar la parte superior del trapecio. Ambos participan en el movimiento. Los colores indican dónde está cada músculo.\n\nGuarda la guía para tu próxima sesión de hombros.\n\n#ElevacionesLaterales #Hombros #TécnicaGym #Anatomía3D\n\nModelo human-muscle-rig © 2026 Robin Neubauer (https://github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Rostro adaptado de MakeHuman, CC0 (https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj). Jordi Fitt adaptó la superficie, la postura, las mancuernas, los colores y la iluminación.",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "f4e1bf3b25d70e3d2e15bcf67fb6306743fc83a47ce9f8c2d677675f63becdfc"
+      },
+      "status": "pending"
     },
     {
       "id": "auto-2027-01-02-story-1300",
