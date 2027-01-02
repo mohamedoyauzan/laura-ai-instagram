@@ -412,13 +412,15 @@
       "kind": "reel",
       "file": "posts/jordi/automation/2027-01-02/remo-24/Jordi-Remo.mp4",
       "caption": "Si tu colega hace el remo distinto, ¿le corriges o le preguntas qué quiere entrenar? 👀\n\nAntes de ver los colores, elige A o B.\n\n🟠 A · Los codos pasan cerca de las costillas. En esta variante se registró más actividad del dorsal ancho.\n\n🔴 B · Los codos se abren y las manos van más separadas. Aumentó la actividad del trapecio y de la parte de atrás del hombro.\n\nLa trampa era dar por hecho que uno estaba mal. Los dos remos trabajan la espalda. Cambia dónde se reparte el esfuerzo.\n\nEn el estudio participaron 21 personas y se probaron varias posiciones de los brazos y de las manos. Midieron actividad eléctrica muscular durante el ejercicio. Para saber con cuál crecería más cada músculo haría falta seguir el entrenamiento durante semanas.\n\nLa próxima vez que os toque espalda, comparad por dónde pasan vuestros codos al tirar. ¿Hacéis los dos el mismo remo?\n\nMás ejercicios en 3D en @jordi_fitt.\nVasconcelos y cols. (2023) · DOI 10.47206/ijsc.v3i1.190\n#RemoEnPolea #DorsalAncho #EntrenamientoDeEspalda #Anatomía3D\n\nModelo adaptado de human-muscle-rig © 2026 Robin Neubauer (github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (dbarchive.biosciencedbc.jp/en/bodyparts3d/). CC BY 4.0, creativecommons.org/licenses/by/4.0/. Rostro de MakeHuman, CC0 (github.com/makehumancommunity/makehuman). Jordi Fitt adaptó superficie, postura y colores, y creó el asiento, las poleas, la animación y el montaje.",
-      "status": "pending",
+      "status": "published",
       "quality": {
         "status": "approved",
         "source_sha256": "8d5c9527fb21698da5575265ff0adc6bbe9c15f79855cab923a22d92acc4514f",
         "cover_archive": "posts/jordi/automation/2027-01-02/remo-24/Portada.jpg",
         "cover_sha256": "8e970be6a4951b776e90b371515fded9b7724e4214d80eff27b4ec2bcf1db3b2"
-      }
+      },
+      "media_id": "18503985898111945",
+      "published_at": "2027-01-02T12:27:41.436701+01:00"
     },
     {
       "id": "auto-2027-01-02-story-1300",
