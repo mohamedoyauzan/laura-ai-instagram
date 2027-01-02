@@ -445,6 +445,42 @@
         "source_sha256": "20b95d37148d10650c846d5b02b6773b1432ccebe7478b1d91a9f7c4f891bb75"
       },
       "status": "pending"
+    },
+    {
+      "id": "auto-2027-01-03-post-1000",
+      "publish_at": "2027-01-03T10:00:00+01:00",
+      "kind": "post",
+      "file": "posts/jordi/automation/2027-01-03/post.jpg",
+      "caption": "¿Tu rutina de espalda tiene dos ejercicios distintos… o dos versiones del mismo tirón? 👀\n\nLa pista está en el cable. Imagínate una flecha que va desde la polea hasta tus manos.\n\n↓ Jalón al pecho. El cable viene de arriba. Bajas la barra hacia la parte alta del pecho.\n\n→ Remo sentado. El cable viene de delante. Acercas las asas al abdomen en esta variante.\n\nEl dorsal ancho participa en ambos. En un estudio se registró su actividad eléctrica mientras los participantes mantenían la posición en el jalón y el remo. Esas mediciones por sí solas no te dicen con cuál crecerá más.\n\nSi el gimnasio está lleno, piensa en la dirección del tirón que buscas antes de cambiar de máquina. ¿Cuál haces primero en tu sesión de espalda?\n\nLehman y cols. (2004) · DOI 10.1186/1476-5918-3-4\n#JalónAlPecho #RemoEnPolea #EntrenamientoDeEspalda #DorsalAncho #Anatomía3D\n\nModelo human-muscle-rig © 2026 Robin Neubauer (https://github.com/robin38n/human-muscle-rig), basado en BodyParts3D © The Database Center for Life Science (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). Licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Rostro de MakeHuman, CC0 (https://github.com/makehumancommunity/makehuman). Jordi Fitt adaptó superficie, postura y colores, y creó las máquinas y la composición.",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "96334ed652fda6f36536139f385ff2a8f8c45f23c60a375ec66d8c160ae0f645"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "auto-2027-01-03-story-1300",
+      "publish_at": "2027-01-03T13:00:00+01:00",
+      "kind": "story",
+      "file": "posts/jordi/automation/2027-01-03/story-13h.jpg",
+      "caption": "",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "06441334978ba0e238a9666c9f0f99c431fbc0e8d4c07bde411d5541984333d3"
+      },
+      "status": "pending"
+    },
+    {
+      "id": "auto-2027-01-03-story-1500",
+      "publish_at": "2027-01-03T15:00:00+01:00",
+      "kind": "story",
+      "file": "posts/jordi/automation/2027-01-03/story-15h.jpg",
+      "caption": "",
+      "quality": {
+        "status": "approved",
+        "source_sha256": "54b87f3f775f45fd6f008ca2448f7e4a50b276af2bec013ffafa4374d3e10f0d"
+      },
+      "status": "pending"
     }
   ]
 }
