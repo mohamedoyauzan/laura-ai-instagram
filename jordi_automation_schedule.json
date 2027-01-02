@@ -402,7 +402,9 @@
         "status": "approved",
         "source_sha256": "f4e1bf3b25d70e3d2e15bcf67fb6306743fc83a47ce9f8c2d677675f63becdfc"
       },
-      "status": "pending"
+      "status": "published",
+      "media_id": "18209404069384221",
+      "published_at": "2027-01-02T11:17:29.552434+01:00"
     },
     {
       "id": "auto-2027-01-02-reel-1200",
